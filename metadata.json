@@ -1,0 +1,6 @@
+{
+  "name": "Mock by Shivraj",
+  "description": "AI-powered MCQ tests for CBSE and BSEB students of classes 10, 11, and 12.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
